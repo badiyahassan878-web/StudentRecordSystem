@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Record System</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .navbar {
+      background-color: #0d1b4c !important; /* Navy Blue */
+    }
+    .navbar-brand {
+      font-size: 1.8rem; /* Weynayn font-ka */
+      font-weight: bold;
+    }
+    .search-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    .container {
+      max-width: 800px; /* Inuu yar noqdo, sawirka la mid ah */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Bar -->
+  <nav class="navbar navbar-dark mb-4">
+    <div class="container-fluid">
+      <span class="navbar-brand mb-0 h1">Student Record System</span>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Search Title + Box -->
+    <div class="mb-3">
+      <div class="search-title">Student Records</div>
+      <input type="text" class="form-control" placeholder="Search">
+    </div>
+
+    <!-- Student Records Table -->
+    <table class="table table-bordered table-striped text-center">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>30182</td>
+          <td>Marwa Hassan Dahir</td>
+          <td>Badiyahassan878@gmail.com</td>
+          <td>
+            <button class="btn btn-sm btn-primary">Edit</button>
+            <button class="btn btn-sm btn-danger">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>30196</td>
+          <td>Ilwaad Kayse Jaamac</td>
+          <td>ilwaadkeyse0@gmail.com</td>
+          <td>
+            <button class="btn btn-sm btn-primary">Edit</button>
+            <button class="btn btn-sm btn-danger">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>30172</td>
+          <td>Mumtaz Ismail Mahamed</td>
+          <td>mumtaazismailmohamed@gmail.com</td>
+          <td>
+            <button class="btn btn-sm btn-primary">Edit</button>
+            <button class="btn btn-sm btn-danger">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Add Student Button -->
+    <button class="btn btn-success">Add Student</button>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
